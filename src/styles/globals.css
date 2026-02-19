@@ -1,0 +1,40 @@
+body {
+  font-family: Inter, system-ui, sans-serif;
+  color: #111;
+  background: #fff;
+}
+
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 32px;
+  padding: 80px;
+}
+
+.product-card {
+  padding: 24px;
+  border-radius: 16px;
+  transition: transform 0.2s ease;
+}
+
+.product-card img {
+  width: 100%;
+  object-fit: contain;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+.price {
+  display: block;
+  margin-top: 8px;
+  color: #666;
+}
+
+.link {
+  display: inline-block;
+  margin-top: 12px;
+  text-decoration: none;
+  font-weight: 500;
+}
