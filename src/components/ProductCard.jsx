@@ -10,7 +10,7 @@ export default function ProductCard({ product }) {
       </span>
 
       <a
-        href="https://wa.me/549XXXXXXXXXX"
+        href="https://wa.me/5491128462282"
         target="_blank"
         className="link"
       >
